@@ -19,6 +19,16 @@
     },
     {
       "FLAGS": "browsable",
+      "PLAYABLE_HINT": "LIST",
+      "BROWSABLE_HINT": "LIST",
+      "METADATA": {
+        "MEDIA_ID": "only_nodes advanced",
+        "DISPLAY_TITLE": "Advanced"
+      },
+      "INCLUDE":"media_items/advanced.json"
+    },
+    {
+      "FLAGS": "browsable",
       "PLAYABLE_HINT": "GRID",
       "BROWSABLE_HINT": "LIST",
       "METADATA": {
