@@ -167,7 +167,8 @@
             android:gravity="center"
             android:orientation="vertical"
             android:background="@color/card_background_color"
-            app:nudgeUpShortcut="@+id/nudge_shortcut">
+            app:nudgeShortcut="@+id/nudge_shortcut"
+            app:nudgeShortcutDirection="up">
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
